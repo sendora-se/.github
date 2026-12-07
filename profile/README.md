@@ -1,0 +1,17 @@
+Sendora sends and receives email for your system through an API and SMTP,
+from your own domain: transactional email, broadcasts and inbound email.
+The service runs in Sweden. Start with the [docs](https://sendora.se/docs).
+
+| Language   | Package                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------ |
+| TypeScript | [`@sendora/sdk`](https://www.npmjs.com/package/@sendora/sdk) on npm                              |
+| Python     | [`sendora`](https://pypi.org/project/sendora/) on PyPI                                           |
+| PHP        | [`sendora/sendora-php`](https://packagist.org/packages/sendora/sendora-php) on Packagist         |
+| Laravel    | [`sendora/sendora-laravel`](https://packagist.org/packages/sendora/sendora-laravel) on Packagist |
+| Go         | [`sendora.se/go/sendora`](https://pkg.go.dev/sendora.se/go/sendora)                              |
+| Java       | `se.sendora:sendora-java` from `maven.sendora.se`                                                |
+| .NET       | [`Sendora`](https://www.nuget.org/packages/Sendora) on NuGet                                     |
+
+The code of the Go, PHP and Laravel packages is public here, and each takes
+issues. Never write a key, a recipient's address or a message's content in
+an issue. For anything else, write to support@sendora.se.
