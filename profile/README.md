@@ -13,8 +13,8 @@ The service runs in Sweden. Start with the [docs](https://sendora.se/docs).
 | .NET       | [`Sendora`](https://www.nuget.org/packages/Sendora) on NuGet                                     |
 
 For coding agents, [`sendora-plugin`](https://github.com/sendora-se/sendora-plugin)
-gives Claude Code, Codex, Cursor and Gemini CLI a skill for each SDK and
-Sendora's MCP server.
+gives Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and Grok
+Build a skill for each SDK and Sendora's MCP server.
 
 The code of the Go, PHP and Laravel packages is public here, and each takes
 issues. Never write a key, a recipient's address or a message's content in
