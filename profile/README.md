@@ -16,6 +16,11 @@ For coding agents, [`sendora-plugin`](https://github.com/sendora-se/sendora-plug
 gives Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and Grok
 Build a skill for each SDK and Sendora's MCP server.
 
-The code of the Go, PHP and Laravel packages is public here, and each takes
-issues. Never write a key, a recipient's address or a message's content in
-an issue. For anything else, write to support@sendora.se.
+Whichever service sends your email, [`smtp-refusals`](https://github.com/sendora-se/deliverability)
+says what it means when Gmail, Microsoft 365, Outlook.com or Yahoo refuses
+one, and what to do about it.
+
+The code of that package and of the Go, PHP and Laravel ones is public here,
+and each takes issues. Never write a key, a recipient's address or a
+message's content in an issue. For anything else, write to
+support@sendora.se.
