@@ -2,15 +2,16 @@ Sendora sends and receives email for your system through an API and SMTP,
 from your own domain: transactional email, broadcasts and inbound email.
 The service runs in Sweden. Start with the [docs](https://sendora.se/docs).
 
-| Language   | Package                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------ |
-| TypeScript | [`@sendora/sdk`](https://www.npmjs.com/package/@sendora/sdk) on npm                              |
-| Python     | [`sendora`](https://pypi.org/project/sendora/) on PyPI                                           |
-| PHP        | [`sendora/sendora-php`](https://packagist.org/packages/sendora/sendora-php) on Packagist         |
-| Laravel    | [`sendora/sendora-laravel`](https://packagist.org/packages/sendora/sendora-laravel) on Packagist |
-| Go         | [`sendora.se/go/sendora`](https://pkg.go.dev/sendora.se/go/sendora)                              |
-| Java       | `se.sendora:sendora-java` from `maven.sendora.se`                                                |
-| .NET       | [`Sendora`](https://www.nuget.org/packages/Sendora) on NuGet                                     |
+| Language    | Package                                                                                                                            |
+| ----------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| TypeScript  | [`@sendora/sdk`](https://www.npmjs.com/package/@sendora/sdk) on npm                                                                |
+| Python      | [`sendora`](https://pypi.org/project/sendora/) on PyPI                                                                             |
+| PHP         | [`sendora/sendora-php`](https://packagist.org/packages/sendora/sendora-php) on Packagist                                           |
+| Laravel     | [`sendora/sendora-laravel`](https://packagist.org/packages/sendora/sendora-laravel) on Packagist                                   |
+| Go          | [`sendora.se/go/sendora`](https://pkg.go.dev/sendora.se/go/sendora)                                                                |
+| Java        | `se.sendora:sendora-java` from `maven.sendora.se`                                                                                  |
+| Spring Boot | `se.sendora:sendora-spring-boot-starter` from `maven.sendora.se`, and `se.sendora:sendora-spring-boot-starter-test` for your tests |
+| .NET        | [`Sendora`](https://www.nuget.org/packages/Sendora) on NuGet                                                                       |
 
 For coding agents, [`sendora-plugin`](https://github.com/sendora-se/sendora-plugin)
 gives Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and Grok
