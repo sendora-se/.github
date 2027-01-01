@@ -22,8 +22,11 @@ one, and what to do about it.
 [`email-header-reader`](https://github.com/sendora-se/deliverability/tree/main/email-header-reader)
 reads an email's headers: how long each server took, and whether the email
 passed SPF, DKIM and DMARC.
+[`swedish-email-templates`](https://github.com/sendora-se/swedish-email-templates)
+has six transactional emails in Swedish and English, as React Email
+components, HTML and plain text.
 
-The code of those two packages and of the Go, PHP and Laravel ones is public
-here, and each takes issues. Never write a key, a recipient's address or a
-message's content in an issue. For anything else, write to
+The code of those three packages and of the Go, PHP and Laravel ones is
+public here, and each takes issues. Never write a key, a recipient's
+address or a message's content in an issue. For anything else, write to
 support@sendora.se.
